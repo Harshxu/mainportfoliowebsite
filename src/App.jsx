@@ -329,7 +329,7 @@ function App() {
                 feel instant.
               </h1>
               <p className="lead">
-                Jaipur-based software developer with 3+ years shipping ASP.NET Core
+                Jaipur-based software developer with 4+ years shipping ASP.NET Core
                 services, SQL optimization, and cloud-ready pipelines. Certified
                 MongoDB Associate with AWS hands-on delivery. Now delivering
                 AI-assisted builds that accelerate UI iteration and harden software
@@ -450,7 +450,7 @@ function App() {
           </div>
           <div className="hero-stats">
             <div className="stat-item">
-              <p className="stat-number">3+ years</p>
+              <p className="stat-number">4+ years</p>
               <p className="stat-label">Production Systems</p>
             </div>
             <div className="stat-item">
@@ -567,7 +567,7 @@ function App() {
               },
               {
                 name: 'AWS',
-                src: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg',
+                src: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg',
               },
             ].map((item, index) => (
               <motion.div
@@ -688,6 +688,13 @@ function App() {
                 badge: 'Workshop',
                 color: 'yellow',
                 tag: 'AWS Cloud',
+              },
+              {
+                title: 'Build with AI Bootcamp, Jaipur',
+                text: 'Google for Developers & H2S — AI Agents, Workflows & GenAI Systems',
+                badge: 'Bootcamp',
+                color: 'purple',
+                tag: 'Google for Developers',
               },
               {
                 title: 'Master of Computer Applications',
